@@ -56,6 +56,10 @@ Before using your PSVR2 on Linux, you will need to make sure you have a **PC com
 5. You should be able to launch SteamVR and see the PSVR2 headset and Sense controller icons in green.
     - If not, check the logs in `~/.steam/steam/logs`, specifically `vrcompositor.txt` and `vrserver.txt` for any errors.
 
+## Room Setup
+
+To have position tracking, you will need to run [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup). Find the Linux release and run it.
+
 ## Configuring SteamVR for the best experience
 
 In `~/.steam/steam/config/steamvr.vrsettings`, you should edit it to add `"enableLinuxVulkanAsync" : true` and `"useFacetRenderer" : true` to the `steamvr` section. Big Valve does not want you to know this.
