@@ -28,9 +28,9 @@ If you already know the firmware version of your headset is 6.00, you can ignore
 3. In the new PowerShell window, type `.\PSVR2Updater.exe`, press the enter key and you should see some information in the window about the current firmware version of your headset.
 4. Ensure that the recovery version does not start with `0x0610` (6.10), `0x07` (7.xx) or a higher number. If your recovery version is newer than 6.00, you will be unable to downgrade your headset to firmware version 6.00, and thus, unable to jailbreak.
 
-- If your headset is already running firmware version 6.00, then you can continue to the guide.
-- If your firmware version is older, you will need to update to firmware version 6.00.
-- If your firmware version is newer, you will need to enter recovery mode and then update to firmware version 6.00 (thus, downgrading your headset).
+- If your headset is already running firmware version 6.00, then you can continue to the jailbreak guide.
+- If your firmware version is older, you will need to [update to firmware version 6.00](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset#updating-your-firmware-version-to-600).
+- If your firmware version is newer, you will need to [enter recovery mode and then update to firmware version 6.00](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset#entering-recovery-mode-for-downgrading) (thus, downgrading your headset).
 
 # Entering recovery mode (for downgrading)
 
@@ -39,7 +39,7 @@ If your headset is already running firmware version 6.00, you should ignore this
 1. Power on your headset (if it's not already turned on), ensuring that the PS VR2 app and SteamVR are closed (or anything else using the headset).
 2. In the folder where `vr2jb` was extracted, while holding down the shift key, right click on an empty part of the folder and click "Open PowerShell window here".
 3. In the new PowerShell window, type `.\vr2jb.exe downgrade`, press the enter key and follow the instructions in the window.
-4. Assuming you did everything correctly after following the instructions, your headset should be in recovery mode. You can now follow the update guide.
+4. Assuming you did everything correctly after following the instructions, your headset should be in recovery mode. You can now follow the [update guide](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset#updating-your-firmware-version-to-600).
 
 # Updating your firmware version (to 6.00)
 
