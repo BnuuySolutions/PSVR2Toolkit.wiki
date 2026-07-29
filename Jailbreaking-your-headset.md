@@ -39,4 +39,4 @@ If your headset is already running firmware version 6.00, you should ignore this
 1. Power on your headset (if it's not already turned on), ensuring that the PS VR2 app and SteamVR are closed (or anything else using the headset).
 2. In the folder where `vr2jb` was extracted, while holding down the shift key, right click on an empty part of the folder and click "Open PowerShell window here".
 3. In the new PowerShell window, type `.\vr2jb.exe downgrade`, press the enter key and follow the instructions in the window.
-4. Assuming you did everything correctly, your headset should be in recovery mode. You can now follow the update guide.
+4. Assuming you did everything correctly after following the instructions, your headset should be in recovery mode. You can now follow the update guide.
