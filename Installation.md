@@ -16,7 +16,7 @@ If you are using Linux, please read more about [Linux support here](https://gith
 2. In File Explorer, go to `C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64`
 3. Rename `driver_playstation_vr2.dll` to `driver_playstation_vr2_orig.dll`
     - Be sure to have file extensions enabled.
-4. Extract the contents of `PSVR2TK-win64-Windows.zip` (Ignition if you are on Linux) to C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64
+4. Extract the contents of `PSVR2TK-win64-Windows.zip` (or PSVR2TK-win64-Ignition.zip if you are on Linux) to `C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64`
     - The contents of the folder should now look like this:
         - driver_playstation_vr2.dll
         - driver_playstation_vr2_orig.dll
@@ -26,6 +26,7 @@ If you are using Linux, please read more about [Linux support here](https://gith
     - Linux will have additional .so files:
         - libcrossipc.so
         - psvr2_toolkit_capi.so
+5. You can now launch SteamVR. Dialogs should no longer appear and you should see "Night Mode" as an option in SteamVR VR settings.
 
 # Installation of PSVR2Toolkit Baballonia Module
 
