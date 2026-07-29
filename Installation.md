@@ -7,3 +7,5 @@
   - For Windows, download both `PSVR2TK-win64-Windows.zip` and `CAPIApps-Windows.zip` (and extract it).
   - For Linux, download both `PSVR2TK-win64-Ignition.zip` and `CAPIApps-Linux.zip` (and extract it).
 - The latest release of [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup/releases) (download `PSVR2Toolkit.UnitySetup-Windows.zip` for Windows or `PSVR2Toolkit.UnitySetup-Linux.zip` for Linux, and extract it).
+
+If you are using Linux, please read more about [Linux support here](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Linux-support). Please note that this page is primarily targeted towards Windows users. Although we fully support Linux, due to how many variables different Linux distros/WMs/DEs have, you will have to substitute Windows parts of this page for your own Linux setup. Sorry!
