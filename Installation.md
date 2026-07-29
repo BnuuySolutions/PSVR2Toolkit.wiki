@@ -28,6 +28,12 @@ If you are using Linux, please read more about [Linux support here](https://gith
         - psvr2_toolkit_capi.so
 5. You can now launch SteamVR. Dialogs should no longer appear and you should see "Night Mode" as an option in SteamVR VR settings.
 
+# CAPI Apps
+
+There are some utilities are provided in the CAPIApps zip:
+- psvr2_toolkit_legacy_ipc_server: Provides legacy IPC support for apps like the PSVR2Toolkit.VRCFT module
+- psvr2_toolkit_capi_test: Allows you to look at CAPI data and send commands such as enabling adaptive triggers, HMD rumble (when jailbroken), and more
+
 # Installation of PSVR2Toolkit Baballonia Module
 
 1. Get the latest release [here](https://github.com/BnuuySolutions/PSVR2Toolkit.Baballonia/releases)
