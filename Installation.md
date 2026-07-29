@@ -14,7 +14,7 @@ If you are using Linux, please read more about [Linux support here](https://gith
 
 1. First, make sure SteamVR and the Playstation VR2 App are closed. You may also have to close Steam too.
 2. In File Explorer, go to `C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64`
-3. Rename `driver_playstation_vr2.dll` to `driver_playstation_vr2_orig.dll`
+3. Rename `driver_playstation_vr2.dll` to `driver_playstation_vr2_orig.dll` (**IT MUST BE CALLED "driver_playstation_vr2_orig.dll", DO NOT RENAME IT TO ANYTHING ELSE, IT MUST BE EXACTLY THAT**)
     - Be sure to have file extensions enabled.
 4. Extract the contents of `PSVR2TK-win64-Windows.zip` (or PSVR2TK-win64-Ignition.zip if you are on Linux) to `C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64`
     - The contents of the folder should now look like this:
