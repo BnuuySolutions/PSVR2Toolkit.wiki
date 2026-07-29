@@ -33,5 +33,8 @@ If you are using Linux, please read more about [Linux support here](https://gith
 1. Get the latest release [here](https://github.com/BnuuySolutions/PSVR2Toolkit.Baballonia/releases)
 2. Extract the contents of `PSVR2Toolkit.Baballonia.zip` to `C:\Program Files (x86)\Steam\steamapps\common\Baballonia\Modules` (or equivalent)
 3. Launch Baballonia
+4. You will need to select some camera address to then select the Playstation VR2 backend
+<img width="322" height="273" alt="image" src="https://github.com/user-attachments/assets/1d2c4f44-e8c5-46ad-a220-8a31bbd9090e" />
+
 
 Requires [Project Babble: Baballonia](https://store.steampowered.com/app/4091970/Project_Babble_Baballonia/)
