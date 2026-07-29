@@ -9,7 +9,7 @@
 # Prerequisites
 
 - The latest release of [PSVR2Updater](https://github.com/RealSupremium/PSVR2Updater/releases) (download `build-release-windows-latest.zip` for Windows or `build-release-ubuntu-latest.zip` for Linux, and extract it).
-- The latest release of [vr2jb](https://github.com/BnuuySolutions/vr2jb/releases).
+- The latest release of [vr2jb](https://github.com/BnuuySolutions/vr2jb/releases) (download the ZIP and extract it).
 - A headset running firmware version 6.00, as the jailbreak only works on firmware version 6.00.
   - **If you don't know what firmware version your headset is running, there is a [guide](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset#checking-your-firmware-version) below to check.**
   - **If your headset is running a newer/older firmware version, you will have to downgrade/update to firmware version 6.00 (respectively).**
