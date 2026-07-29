@@ -3,7 +3,7 @@ PlayStation VR2 Toolkit supports Linux using a new piece of software we have dev
 > [!CAUTION]
 > You should have some basic knowledge of how to use Linux. If you don't, you'll probably have a bad time trying to get everything to work. Using your favorite search engine or asking others for help is a good idea if you are stuck.
 >
-> Wired Linux VR is also not guaranteed to be a good experience depending on your GPU and which architecture you use and what settings your distro applies. CachyOS or any immutable distro is not recommended, but it is possible if you know what you're doing.
+> Wired Linux VR is also not guaranteed to be a good experience depending on your GPU and which architecture you use and what settings your distro applies. Any immutable distro is not recommended, but it is possible if you know what you're doing.
 >
 > SteamVR on Linux also has some issues and missing features. **You have been warned.**
 
