@@ -11,7 +11,7 @@
 - The latest release of [PSVR2Updater](https://github.com/RealSupremium/PSVR2Updater/releases) (download `build-release-windows-latest.zip` for Windows or `build-release-ubuntu-latest.zip` for Linux, and extract it).
 - The latest release of [vr2jb](https://github.com/BnuuySolutions/vr2jb/releases).
 - A headset running firmware version 6.00, as the jailbreak only works on firmware version 6.00.
-  - **If you don't know what firmware version your headset is running, there is a guide below to check.**
+  - **If you don't know what firmware version your headset is running, there is a [guide](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset#checking-your-firmware-version) below to check.**
   - **If your headset is running a newer/older firmware version, you will have to downgrade/update to firmware version 6.00 (respectively).**
     - This means that if you use your headset on PS5, it will automatically update the firmware again. You should either stop using your headset on PS5, or buy another headset, downgrade each time you connect it back to your PC, or don't jailbreak at all.
       - **Updating the firmware has the risk of making downgrading impossible (if Sony patches it) in the future, while currently this is not a problem, you should try avoiding firmware updates. You have been warned.**
@@ -31,4 +31,4 @@ If you already know the firmware version of your headset is 6.00, you can ignore
 
 # Entering recovery mode (for downgrading)
 
-If your headset is already running firmware version 6.00 or an older firmware version, this guide should be ignored entirely. For headsets running older firmware versions, you should follow the upgrade guide.
+If your headset is already running firmware version 6.00, you should ignore this guide entirely. **However, for headsets running older firmware versions, you should follow the update guide.**
