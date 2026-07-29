@@ -6,4 +6,14 @@
 > [!NOTE]
 > The jailbreak is **NOT PERSISTENT**, this means that each time the headset is shut down (red LED on the headset), you will have to **RUN THE JAILBREAK AGAIN** when you power on the headset before launching SteamVR. We have plans in the future to make this more seamless, but for now, you will have to do this manually.
 
-# TODO
+# Prerequisites
+
+- The latest release of [PSVR2Updater](https://github.com/RealSupremium/PSVR2Updater/releases).
+- The latest release of [vr2jb](https://github.com/BnuuySolutions/vr2jb/releases).
+- A headset running firmware version 6.00, as the jailbreak only works on firmware version 6.00.
+  - **If you don't know what firmware version your headset is running, there is a guide below to check.**
+  - **If your headset is running a newer/older firmware version, you will have to downgrade/upgrade (respectively).**
+    - This means that if you use your headset on PS5, it will automatically update the firmware again. You should either stop using your headset on PS5, or buy another headset, downgrade each time you connect it back to your PC, or don't jailbreak at all.
+      - **Updating the firmware has the risk of making downgrading impossible (if Sony patches it) in the future, while currently this is not a problem, you should try avoiding firmware updates. You have been warned.**
+    - You will need the following prerequisites if you need to downgrade/upgrade (if your firmware is newer/older than 6.00):
+      - [PS VR2 firmware version 6.00](https://archive.org/download/ps-vr2-firmware-archive/HMD2_FIRMWARE_V06_00.CUP)
