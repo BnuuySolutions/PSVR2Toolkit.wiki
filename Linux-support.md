@@ -1,0 +1,1 @@
+PlayStation VR2 Toolkit supports Linux using a new piece of software we have developed, called [Ignition](https://github.com/BnuuySolutions/Ignition), which lets you run supported Windows SteamVR drivers on Linux, using Wine/Proton.
