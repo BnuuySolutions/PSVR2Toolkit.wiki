@@ -77,4 +77,4 @@ Your `steamvr` section should look like this:
    }
 ```
 
-**_Do not forget to put commas after each line expect for the last one, or else the config will be wiped due to syntax errors._**
+**_Do not forget to put commas after each line except for the last one, or else the config will be wiped due to syntax errors._**
