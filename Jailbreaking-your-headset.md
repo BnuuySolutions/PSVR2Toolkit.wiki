@@ -17,7 +17,7 @@
       - **Updating the firmware has the risk of making downgrading impossible (if Sony patches it) in the future, while currently this is not a problem, you should try avoiding firmware updates. You have been warned.**
     - You will need to acquire PS VR2 firmware version 6.00 (if you don't have it, you can download it from [here](https://archive.org/download/ps-vr2-firmware-archive/HMD2_FIRMWARE_V06_00.CUP)).
 
-Please note that this page is primarily targeted towards Windows users. Although we fully support Linux, making this page have the correct information for a small subset of users is not on our priority, especially due to not every Linux distro/DE being the same (thus making the page pointless). If you use Linux, you will have to loosely follow this page. Sorry!
+Please note that this page is primarily targeted towards Windows users. Although we fully support Linux, making this page have the correct information for a small subset of users is not on our priority, especially due to not every Linux distro/DE/WM being the same (thus making the page pointless). If you use Linux, you will have to loosely follow this page. Sorry!
 
 # Checking your firmware version
 
