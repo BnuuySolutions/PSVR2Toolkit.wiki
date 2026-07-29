@@ -28,3 +28,7 @@ If you already know the firmware version of your headset is 6.00, you can ignore
 - If your headset is already running firmware version 6.00, then you can continue to the guide.
 - If your firmware version is older, you will need to update to firmware version 6.00.
 - If your firmware version is newer, you will need to enter recovery mode and then update to firmware version 6.00 (thus, downgrading your headset).
+
+# Entering recovery mode (for downgrading)
+
+If your headset is already running firmware version 6.00 or an older firmware version, this guide should be ignored entirely. For headsets running older firmware versions, you should follow the upgrade guide.
