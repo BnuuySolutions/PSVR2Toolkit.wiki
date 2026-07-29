@@ -21,5 +21,7 @@
 
 If you already know the firmware version of your headset is 6.00, you can ignore this guide entirely.
 
-
-
+1. Power on your headset (if it's not already turned on), ensuring that the PS VR2 app and SteamVR are closed (or anything else using the headset).
+1. In the folder where `PSVR2Updater` was extracted, while holding down the shift key, right click on an empty part of the folder and click "Open PowerShell window here".
+2. In the new PowerShell window, type `.\PSVR2Updater.exe` and press the enter key. You should see some information about the current firmware version on your headset.
+3. Ensure that the recovery version does not start with `0x0610`, `0x07` or a higher number. If your recovery version is too new, you will be unable to downgrade your headset to a firmware version earlier than the recovery version, and thus, unable to jailbreak.
