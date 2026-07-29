@@ -9,3 +9,28 @@
 - The latest release of [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup/releases) (download `PSVR2Toolkit.UnitySetup-Windows.zip` for Windows or `PSVR2Toolkit.UnitySetup-Linux.zip` for Linux, and extract it).
 
 If you are using Linux, please read more about [Linux support here](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Linux-support). Please note that this page is primarily targeted towards Windows users. Although we fully support Linux, due to how many variables different Linux distros/WMs/DEs have, you will have to substitute Windows parts of this page for your own Linux setup. Sorry!
+
+# Installation of PSVR2Toolkit SteamVR Driver
+
+1. First, make sure SteamVR and the Playstation VR2 App are closed. You may also have to close Steam too.
+2. In File Explorer, go to `C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64`
+3. Rename `driver_playstation_vr2.dll` to `driver_playstation_vr2_orig.dll`
+    - Be sure to have file extensions enabled.
+4. Extract the contents of `PSVR2TK-win64-Windows.zip` (Ignition if you are on Linux) to C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\SteamVR_Plug-In\bin\win64
+    - The contents of the folder should now look like this:
+        - driver_playstation_vr2.dll
+        - driver_playstation_vr2_orig.dll
+        - libcrossipc.dll
+        - libusb-1.0.dll
+        - psvr2_toolkit_capi.dll
+    - Linux will have additional .so files:
+        - libcrossipc.so
+        - psvr2_toolkit_capi.so
+
+# Installation of PSVR2Toolkit Baballonia Module
+
+1. Get the latest release [here](https://github.com/BnuuySolutions/PSVR2Toolkit.Baballonia/releases)
+2. Extract the contents of `PSVR2Toolkit.Baballonia.zip` to `C:\Program Files (x86)\Steam\steamapps\common\Baballonia\Modules` (or equivalent)
+3. Launch Baballonia
+
+Requires [Project Babble: Baballonia](https://store.steampowered.com/app/4091970/Project_Babble_Baballonia/)
