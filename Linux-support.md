@@ -61,6 +61,10 @@ Before using your PSVR2 on Linux, you will need to make sure you have a **PC com
 
 To have position tracking, you will need to run [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup). Find the Linux release and run it.
 
+## Audio
+
+To hear audio from the PSVR2 headset, make sure you set the GPU Audio Output Profile to HDMI 2
+
 ## Configuring SteamVR for the best experience
 
 In `~/.steam/steam/config/steamvr.vrsettings`, you should edit it to add `"enableLinuxVulkanAsync" : true` and `"useFacetRenderer" : true` to the `steamvr` section. Big Valve does not want you to know this.
