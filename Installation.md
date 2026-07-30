@@ -26,6 +26,7 @@ If you are using Linux, please read more about [Linux support here](https://gith
     - Linux will have additional .so files:
         - libcrossipc.so
         - psvr2_toolkit_capi.so
+    - The `.gitignore` file can be deleted if you wish, as it does nothing.
 5. You can now launch SteamVR. Dialogs should no longer appear and you should see "Night Mode" as an option in SteamVR VR settings.
 
 # CAPI Apps
