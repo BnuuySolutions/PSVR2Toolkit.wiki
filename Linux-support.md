@@ -38,7 +38,7 @@ Ignition currently is **NOT** in any package manager, so you must download the r
 ## Getting the prerequisites ready
 1. First, install Steam, where you will then get SteamVR, PlayStation VR2 App, and Proton Experimental.
 2. Get `jq` from your package manager of choice. This is for the Ignition setup shell script to create the config for you.
-3. For user apps like SteamVR, Ignition, PSVR2Updater, vr2jb, etc. to work, you will need to install `xr-hardware`. Do not get it from a package manager. Run the following one-liner:
+3. For user apps like SteamVR, Ignition, PSVR2Updater, vr2jb, etc. to work, you will need to install `xr-hardware`. Do not get it from a package manager, as the left controller will not work. Run the following one-liner:
     - `sudo wget -O /etc/udev/rules.d/70-xrhardware.rules "https://gitlab.freedesktop.org/monado/utilities/xr-hardware/-/raw/main/70-xrhardware.rules?ref_type=heads" && sudo systemctl restart systemd-udevd`
 4. Follow the instructions for installing SteamVRLinuxFixes on [the main GitHub page](https://github.com/BnuuySolutions/SteamVRLinuxFixes). SteamVRLinuxFixes is required to fix what Valve hasn't bothered fixing.
 
