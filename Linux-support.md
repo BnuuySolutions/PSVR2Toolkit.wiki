@@ -49,7 +49,7 @@ Before using your PSVR2 on Linux, you will need to make sure you have a **PC com
 ## Using Ignition
 1. First, extract the contents of `Ignition-Linux-Windows.zip` to a folder like `/opt/ignition/` or `~/ignition`. The Ignition folder **MUST** be accessible through the Steam Linux Runtime container.
 2. Assuming your Steam folder is at `~/.steam/steam/` (if it is not, try finding it), run `./install_ignition.sh "$HOME/.steam/steam/steamapps/common/PlayStation VR2 App/SteamVR_Plug-In/"` while in the folder you extracted Ignition to.
-3. Next, navigate to `~/.steam/steam/steamapps/common/PlayStation VR2 App/SteamVR_Plug-In/bin/linux64` and run `install_driver.sh` in the folder.
+3. Next, navigate to `~/.steam/steam/steamapps/common/PlayStation VR2 App/SteamVR_Plug-In/bin/linux64` and run `driver_install.sh` in the folder.
     - Double check that `~/.config/openvr/openvrpaths.vrpath` has something like `"/home/username/.steam/steam/steamapps/common/PlayStation VR2 App/SteamVR_Plug-In"` in the `external_drivers` list. If `openvrpaths.vrpath` does not exist, you may need to run SteamVR once before using `install_driver.sh`.
 4. Now, you will install the experimental PSVR2Toolkit release
     - Renaming `driver_playstation_vr2.dll` to `driver_playstation_vr2_orig.dll`
