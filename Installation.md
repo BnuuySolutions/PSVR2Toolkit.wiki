@@ -37,6 +37,8 @@ There are some utilities are provided in the CAPIApps zip:
 
 # Installation of PSVR2Toolkit Baballonia Module
 
+**You need to have your headset jailbroken. [See instructions here](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset).**
+
 1. Get the latest release [here](https://github.com/BnuuySolutions/PSVR2Toolkit.Baballonia/releases)
 2. Extract the contents of `PSVR2Toolkit.Baballonia.zip` to `C:\Program Files (x86)\Steam\steamapps\common\Baballonia\Modules` (or equivalent)
 3. Launch Baballonia
