@@ -3,7 +3,7 @@
 # Prerequisites
 
 - [PlayStation VR2 App from Steam](https://store.steampowered.com/app/2580190/PlayStationVR2_App/)
-- The latest release of [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/releases)
+- The latest (experimental) release of [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/releases/tag/v1.0.0-experimental-1)
   - For Windows, download both `PSVR2TK-win64-Windows.zip` and `CAPIApps-Windows.zip` (and extract it).
   - For Linux, download both `PSVR2TK-win64-Ignition.zip` and `CAPIApps-Linux.zip` (and extract it).
 - The latest release of [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup/releases) (download `PSVR2Toolkit.UnitySetup-Windows.zip` for Windows or `PSVR2Toolkit.UnitySetup-Linux.zip` for Linux, and extract it).
@@ -31,7 +31,7 @@ If you are using Linux, please read more about [Linux support here](https://gith
 
 # CAPI Apps
 
-There are some utilities are provided in the CAPIApps zip:
+There are some utilities are provided in the CAPIApps zip in [the PSVR2Toolkit release](https://github.com/BnuuySolutions/PSVR2Toolkit/releases/tag/v1.0.0-experimental-1):
 - psvr2_toolkit_legacy_ipc_server: Provides legacy IPC support for apps like the PSVR2Toolkit.VRCFT module
 - psvr2_toolkit_capi_test: Allows you to look at CAPI data and send commands such as enabling adaptive triggers, HMD rumble (when jailbroken), and more
 
