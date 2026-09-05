@@ -87,3 +87,42 @@ Your `steamvr` section should look like this:
 ```
 
 **_Do not forget to put commas after each line except for the last one, or else the config will be wiped due to syntax errors._**
+
+## Troubleshooting
+
+This section covers some common issues when using Ignition and PSVR2Toolkit.
+
+### Installation
+- Make sure SteamVR, PSVR2 App and Proton Experimental are installed on the main OS Drive. This is where Ignition and PSVR2 Toolkit expect them.
+    - To make sure Proton is detected by Ignition, you can also run `./proton run cmd` in `~/.steam/steam/steamapps/common/PlayStation VR2 App/SteamVR_Plug-In/bin/linux64/` and see what the script outputs as well as if a command prompt window appears.
+- Try using the beta version of SteamVR.
+- Make sure to setup your play area using [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup) to have 6DOF tracking and avoid SteamVR bugs when no play area is set.
+
+### Controllers not showing up in SteamVR
+Make sure "Gamepad Support" is disabled in SteamVR's manage add-ons section. Also, double check `xr-hardware` is installed. Disconnecting and reconnecting the controllers can help.
+
+### Left controller not working
+- Make sure you followed the steps described above to install `xr-hardware` correctly. The package manager version is out-of-date.
+
+### SteamVR Error 497 (Failed to Connect to Window Manager)
+This is typically caused by bugged Mesa driver builds (specifically Mesa 25.3.0–25.3.1). Check your installed Mesa version with:
+```bash
+vulkaninfo --summary
+```
+
+Some window managers or desktop environments may not support DRM leasing. Make sure you're using a version that does support DRM leasing.
+
+### Bad controller tracking
+Due to a limitation in BlueZ, the polling rate for the controllers cannot be set properly to achieve the same tracking quality as on Windows. By default, the Linux kernel does not allow Bluetooth devices to enter "sniff mode" to reduce bandwidth. With both controllers running at the maximum poll rate, this causes instability.
+There is a [community patch](https://github.com/RealSupremium/bluez/commit/fadd6455d4e9716b6c724681e18cfb3d7a1704e4) available. 
+You will need to build it from source or wait for it to be upstreamed.
+
+### Other issues
+
+If none of these issues above helped or match your problem, please join [our Discord](https://discord.gg/jym8CgJPF3) and ask in our support channels.
+When asking for help try to provide some information about your setup like:
+- Linux Distro and version (eg `Linux Mint 22.3`, `Bazzite 44` or `CachyOS`)
+- Mesa driver version: `vulkaninfo --summary`
+- Do you have `Proton Experimental` installed on your main OS drive where you have Steam installed?
+- Any error logs in `~/.steam/steam/logs`, specifically `vrcompositor.txt` and `vrserver.txt`
+- Screenshots, if applicable
