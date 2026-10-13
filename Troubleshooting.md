@@ -20,6 +20,10 @@ Use [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.Uni
 
 If you want to use the stock setup app, you will likely have it installed at `C:\Program Files (x86)\Steam\steamapps\common\PlayStation VR2 App\PlayAreaSetup\PlayAreaSetup.exe`
 
+## The passthrough cameras or eye tracking do not work
+
+The PSVR2 uses USB 3.0, which can be prune to bandwidth issues on some motherboards and specific USB ports. Try another USB port and/or reboot the headset. AM4 motherboard users find USB ports that are connected to the CPU instead of the chipset work better for the PSVR2.
+
 ## Other issues
 
 If none of these issues above helped or match your problem, please join [our Discord](https://discord.gg/jym8CgJPF3) and ask in our support channels.
