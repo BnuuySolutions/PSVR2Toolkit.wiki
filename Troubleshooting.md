@@ -24,6 +24,24 @@ If you want to use the stock setup app, you will likely have it installed at `C:
 
 The PSVR2 uses USB 3.0, which can be prune to bandwidth issues on some motherboards and specific USB ports. Try another USB port and/or reboot the headset. AM4 motherboard users find USB ports that are connected to the CPU instead of the chipset work better for the PSVR2.
 
+## My headset is blinking red and shutting off
+This typically indicates hardware failure. Try troubleshooting the issue without PSVR2TK installed or on a PS5. The "gaze" related failures can potentially be mitigated by setting `disableGaze` to `true` for the `playstation_vr2_ex` section in `steamvr.vrsettings`.
+
+Use this table as a reference to narrow down the exact hardware failure. Using `.\vr2jb.exe shell dmesg` (or `./vr2jb shell dmesg`) while on firmware v06.00, you can get a more detailed log of the failure from PSVR2 device logs.
+
+| LED Behavior           | Error                                                      |
+|------------------------|------------------------------------------------------------|
+| Fast Breathing Red LED | Overheating                                                |
+| Slow Breathing Red LED | No fan sensor data (Tachometer failure)                    |
+| 3 Blinks of Red LED    | Panel Init Fail                                            |
+| 4 Blinks of Red LED    | Left gaze camera failure                                   |
+| 5 Blinks of Red LED    | 1 or 2 tracking cameras on the left side failed            |
+| 6 Blinks of Red LED    | IMU failure                                                |
+| 7 Blinks of Red LED    | 1 or 2 tracking cameras on the right side failed           |
+| 8 Blinks of Red LED    | Right gaze camera failure OR gaze LED driver failure       |
+| 10 Blinks of Red LED   | IPD sensor, Temperature sensor, or presence sensor failure |
+
+
 ## Other issues
 
 If none of these issues above helped or match your problem, please join [our Discord](https://discord.gg/jym8CgJPF3) and ask in our support channels.
