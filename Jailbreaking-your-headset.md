@@ -1,5 +1,8 @@
 # !! PLEASE READ THE WHOLE PAGE BEFORE CONTINUING, YOU WILL BE LAUGHED AT IF YOU IGNORE STEPS AND COMPLAIN TO US ABOUT ISSUES !!
 
+> [!NOTE]
+> You MUST use the v1.0.0 experimental release of PSVR2Toolkit for jailbreak features. Using v06.00 firmware on anything else will result in no picture in the headset and the app telling you to update. Latest experimental release: https://github.com/BnuuySolutions/PSVR2Toolkit/releases/tag/v1.0.0-experimental-4
+
 > [!WARNING]
 > There is a risk of bricking your headset by jailbreaking it, while we've done our best to make sure the jailbreak is as safe as possible (in testing, we haven't seen any bricked or damaged hardware as a result of using the jailbreak utility normally), there is always risks with this kind of thing. Please do not paste random commands into the shell of the headset if you are unaware as to what they will do. **WE ARE NOT RESPONSIBLE FOR ANY BRICKED OR DAMAGED HARDWARE THAT MAY HAPPEN OR OCCUR BY USAGE OF THIS UTILITY.**
 
@@ -8,6 +11,7 @@
 
 # Prerequisites
 
+- The latest v1.0.0 experimental release of PSVR2Toolkit ([see install guide here](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Installation))
 - The latest release of [PSVR2Updater](https://github.com/RealSupremium/PSVR2Updater/releases) (download `build-release-windows-latest.zip` for Windows or `build-release-ubuntu-latest.zip` for Linux, and extract it).
 - The latest release of [vr2jb](https://github.com/BnuuySolutions/vr2jb/releases) (download the ZIP and extract it).
 - A headset running firmware version 6.00, as the jailbreak only works on firmware version 6.00.
