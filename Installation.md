@@ -1,5 +1,7 @@
 # !! PLEASE READ THE WHOLE PAGE BEFORE CONTINUING, YOU WILL BE LAUGHED AT IF YOU IGNORE STEPS AND COMPLAIN TO US ABOUT ISSUES !!
 
+# !! NOTE THAT [JAILBREAKING YOUR HEADSET](https://github.com/BnuuySolutions/PSVR2Toolkit/wiki/Jailbreaking-your-headset) IS ENTIRELY OPTIONAL, IT IS ONLY REQUIRED IF YOU WANT TO USE HEADSET VIBRATION AND EYE-TRACKING CAMERA FEED !!
+
 # Prerequisites
 
 - [PlayStation VR2 App from Steam](https://store.steampowered.com/app/2580190/PlayStationVR2_App/)
