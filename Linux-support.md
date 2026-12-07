@@ -33,7 +33,7 @@ You will need the following prerequisites installed:
 - [SteamVRLinuxFixes](https://github.com/BnuuySolutions/SteamVRLinuxFixes)
 
 
-Ignition currently is **NOT** in any package manager, so you must download the release from GitHub [here](https://github.com/BnuuySolutions/Ignition/releases/tag/v1.0.0).
+Ignition is available from AUR as [openvr-ignition-bin](https://aur.archlinux.org/packages/openvr-ignition-bin) and [openvr-ignition-git](https://aur.archlinux.org/packages/openvr-ignition-git). For other distros, [download the latest release from GitHub](https://github.com/BnuuySolutions/Ignition/releases).
 
 ## Getting the prerequisites ready
 1. First, install Steam, where you will then get SteamVR, PlayStation VR2 App, and Proton Experimental.
