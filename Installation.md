@@ -5,7 +5,7 @@
 # Prerequisites
 
 - [PlayStation VR2 App from Steam](https://store.steampowered.com/app/2580190/PlayStationVR2_App/)
-- The latest (experimental) release of [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/releases/tag/v1.0.0-experimental-3)
+- The latest (experimental) release of [PSVR2Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/releases/tag/v1.0.0-experimental-4)
   - For Windows, download both `PSVR2TK-win64-Windows.zip` and `CAPIApps-Windows.zip` (and extract it).
   - For Linux, download both `PSVR2TK-win64-Ignition.zip` and `CAPIApps-Linux.zip` (and extract it).
 - The latest release of [PSVR2Toolkit.UnitySetup](https://github.com/BnuuySolutions/PSVR2Toolkit.UnitySetup/releases) (download `PSVR2Toolkit.UnitySetup-Windows.zip` for Windows or `PSVR2Toolkit.UnitySetup-Linux.zip` for Linux, and extract it).
